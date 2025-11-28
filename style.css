@@ -187,9 +187,10 @@ footer {
   background-color: #ff2b54;
   color: #fff;
   font-size: 0.9rem;
-  line-height: 18px;
+  line-height: 13px;
   text-align: center;
   border: 2px solid #000;
+  translate: -50% 50%;
 }
 
 
@@ -201,6 +202,7 @@ footer {
   bottom: 0;
   height: 60px;
   background-color: #050814;
+  
 
   display: flex;             
   justify-content: space-around;
